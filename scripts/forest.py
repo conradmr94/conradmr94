@@ -103,7 +103,7 @@ def render(weeks):
     rnd = random.Random(7)
 
     col_w, row_h = 17, 15
-    left, top = 56, 104
+    left, top = 56, 84
     W = left + col_w * len(weeks) + 30
     H = top + row_h * 7 + 62
 
@@ -169,8 +169,7 @@ def render(weeks):
   <g clip-path="url(#f)">
     <rect width="{W}" height="{H}" fill="url(#sky)"/>
     {stars}
-    <text class="sub" x="{left}" y="30">A YEAR IN THE WOODS · {span.upper()}</text>
-    <text class="h" x="{left}" y="54">Every day on GitHub, grown into a forest</text>
+    <text class="sub" x="{left}" y="32">A YEAR IN THE WOODS · {span.upper()}</text>
     {"".join(months)}
     <rect x="0" y="{top + row_h * 7 + 2}" width="{W}" height="{H}" fill="{PANEL}" opacity=".5"/>
     {"".join(trees)}
