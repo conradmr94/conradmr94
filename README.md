@@ -76,7 +76,7 @@ Three more apps, designed, built, and released end to end.
 
 ### 🧭 The trail so far
 
-<p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Concord Systems 2025, Amazon Web Services now."></p>
+<p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Amazon Web Services now."></p>
 
 <details>
 <summary><b>Field notes</b> — roles in detail</summary>
@@ -89,9 +89,6 @@ Three more apps, designed, built, and released end to end.
   environment supporting real-time work.
 - **Machine Learning Researcher, University of Michigan** · Oct 2021–Oct 2025 · Ann Arbor, MI —
   how people understand, and misunderstand, machine-learning explanations.
-- **Software Engineer, Web3 Trading Infrastructure, Concord Systems Corp.** · Jun–Aug 2025 ·
-  New York (remote) — backend for institutional trading: transaction signing, approvals, and
-  order execution.
 - **Counterintelligence Agent · Team Chief · Cyber Network Operator, U.S. Marine Corps** ·
   Aug 2012–Jan 2021
 

@@ -196,11 +196,10 @@ def trail():
     W, H = 1000, 300
     # (x, y, label_above, year, org, role)
     stops = [
-        (120, 215, True, "2012", "U.S. Marine Corps", "Counterintelligence"),
-        (310, 140, False, "2021", "University of Michigan", "ML research"),
-        (500, 205, True, "2023", "Northrop Grumman", "Systems architecture"),
-        (690, 125, False, "2025", "Concord Systems", "Trading infrastructure"),
-        (880, 80, False, "Now", "Amazon Web Services", "SDE II"),
+        (150, 215, True, "2012", "U.S. Marine Corps", "Counterintelligence"),
+        (390, 140, False, "2021", "University of Michigan", "ML research"),
+        (630, 205, True, "2023", "Northrop Grumman", "Systems architecture"),
+        (860, 85, False, "Now", "Amazon Web Services", "SDE II"),
     ]
     d = f"M{stops[0][0]},{stops[0][1]}"
     for (x0, y0, *_), (x1, y1, *_) in zip(stops, stops[1:]):
@@ -218,7 +217,7 @@ def trail():
       <text x="{x}" y="{ty + 37}" text-anchor="middle" class="role">{role}</text>
     </g>""")
     flag_x, flag_y = stops[-1][0], stops[-1][1]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Concord Systems 2025, Amazon Web Services now.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Amazon Web Services now.">
   <defs>{GLOW}<clipPath id="f"><rect width="{W}" height="{H}" rx="14"/></clipPath></defs>
   <style>{FIREFLY_CSS}
   .path {{ stroke-dasharray: 2 9; stroke-linecap: round; animation: walk 2.4s linear infinite; }}
