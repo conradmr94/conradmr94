@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="A campfire in the woods. Thanks for visiting.">
+  <defs><filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="fireglow"><stop offset="0" stop-color="#e2b66d" stop-opacity=".45"/><stop offset="1" stop-color="#e2b66d" stop-opacity="0"/></radialGradient>
+    <clipPath id="f"><rect width="1200" height="170" rx="14"/></clipPath>
+  </defs>
+  <style>
+  .ff { fill: #e2b66d; filter: url(#glow); animation-name: blink, drift1; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+  .d2 { animation-name: blink, drift2; }
+  .d3 { animation-name: blink, drift3; }
+  @keyframes blink { 0%,100% { opacity: 0; } 40%,60% { opacity: .95; } }
+  @keyframes drift1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(14px,-10px); } }
+  @keyframes drift2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-12px,-14px); } }
+  @keyframes drift3 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(8px,12px); } }
+  .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 1.1s ease-in-out infinite alternate; }
+  .f2 { animation-duration: .8s; animation-delay: -.3s; }
+  .f3 { animation-duration: 1.4s; animation-delay: -.6s; }
+  @keyframes flick { from { transform: scale(1,1) skewX(0); } to { transform: scale(.88,1.12) skewX(4deg); } }
+  .halo { animation: halo 2.6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+  @keyframes halo { from { opacity: .7; transform: scale(.95); } to { opacity: 1; transform: scale(1.06); } }
+  .spark { fill: #e2b66d; animation: rise 3s ease-out infinite; }
+  @keyframes rise { from { transform: translate(0,0); opacity: 1; } to { transform: translate(10px,-70px); opacity: 0; } }
+  .msg { font: italic 400 20px 'Cormorant Garamond', 'Iowan Old Style', Georgia, 'Times New Roman', serif; fill: #cdd6d1; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#f)">
+    <rect width="1200" height="170" fill="#111d18"/>
+    <circle class="star" cx="457" cy="16" r="0.8" style="animation-duration:6.6s;animation-delay:-2.7s"/>
+    <circle class="star" cx="1076" cy="20" r="1.0" style="animation-duration:4.5s;animation-delay:-5.1s"/>
+    <circle class="star" cx="692" cy="55" r="0.6" style="animation-duration:4.8s;animation-delay:-1.1s"/>
+    <circle class="star" cx="180" cy="51" r="0.8" style="animation-duration:4.0s;animation-delay:-4.8s"/>
+    <circle class="star" cx="701" cy="8" r="0.6" style="animation-duration:4.7s;animation-delay:-2.0s"/>
+    <circle class="star" cx="882" cy="5" r="1.0" style="animation-duration:5.9s;animation-delay:-0.9s"/>
+    <circle class="star" cx="804" cy="9" r="0.8" style="animation-duration:5.8s;animation-delay:-6.9s"/>
+    <circle class="star" cx="64" cy="22" r="0.6" style="animation-duration:5.4s;animation-delay:-1.3s"/>
+    <circle class="star" cx="1065" cy="59" r="1.0" style="animation-duration:4.6s;animation-delay:-0.7s"/>
+    <circle class="star" cx="112" cy="2" r="1.3" style="animation-duration:6.4s;animation-delay:-1.6s"/>
+    <circle class="star" cx="103" cy="5" r="1.3" style="animation-duration:4.7s;animation-delay:-5.2s"/>
+    <circle class="star" cx="648" cy="62" r="1.3" style="animation-duration:4.3s;animation-delay:-1.0s"/>
+    <circle class="star" cx="79" cy="3" r="0.6" style="animation-duration:6.9s;animation-delay:-4.9s"/>
+    <circle class="star" cx="1074" cy="29" r="0.6" style="animation-duration:5.4s;animation-delay:-2.9s"/>
+    <circle class="star" cx="1018" cy="67" r="0.8" style="animation-duration:3.9s;animation-delay:-2.5s"/>
+    <circle class="star" cx="552" cy="51" r="1.3" style="animation-duration:3.3s;animation-delay:-4.7s"/>
+    <circle class="star" cx="651" cy="65" r="0.8" style="animation-duration:4.1s;animation-delay:-6.3s"/>
+    <circle class="star" cx="391" cy="65" r="1.3" style="animation-duration:6.2s;animation-delay:-2.1s"/>
+    <circle class="star" cx="529" cy="6" r="0.8" style="animation-duration:3.9s;animation-delay:-1.6s"/>
+    <circle class="star" cx="563" cy="17" r="0.8" style="animation-duration:5.2s;animation-delay:-4.4s"/>
+    <circle class="star" cx="591" cy="9" r="1.3" style="animation-duration:5.7s;animation-delay:-0.8s"/>
+    <circle class="star" cx="1197" cy="42" r="0.8" style="animation-duration:5.2s;animation-delay:-3.5s"/>
+    <circle class="star" cx="1165" cy="63" r="1.0" style="animation-duration:3.1s;animation-delay:-4.1s"/>
+    <circle class="star" cx="1130" cy="45" r="0.8" style="animation-duration:4.6s;animation-delay:-6.8s"/>
+    <circle class="star" cx="1154" cy="3" r="1.0" style="animation-duration:3.9s;animation-delay:-2.8s"/>
+    <circle class="star" cx="1118" cy="67" r="1.0" style="animation-duration:3.6s;animation-delay:-6.0s"/>
+    <circle class="star" cx="734" cy="58" r="1.0" style="animation-duration:5.5s;animation-delay:-2.9s"/>
+    <circle class="star" cx="484" cy="34" r="0.8" style="animation-duration:3.4s;animation-delay:-3.3s"/>
+    <circle class="star" cx="529" cy="34" r="1.3" style="animation-duration:4.2s;animation-delay:-1.7s"/>
+    <circle class="star" cx="566" cy="40" r="1.3" style="animation-duration:3.2s;animation-delay:-5.8s"/>
+    <path d="M-10.0,90.5 L0.9,124.1 L-20.9,124.1Z M-10.0,108.2 L3.5,141.8 L-23.5,141.8Z M-10.0,125.9 L6.0,159.5 L-26.0,159.5Z M-10.0,143.6 L8.6,177.2 L-28.6,177.2Z M-12.7,168.3 h5.3 v10.6 h-5.3Z M36.9,106.5 L45.4,132.6 L28.5,132.6Z M36.9,120.2 L47.4,146.3 L26.5,146.3Z M36.9,133.9 L49.3,160.0 L24.5,160.0Z M36.9,147.6 L51.3,173.7 L22.5,173.7Z M34.9,166.8 h4.1 v8.2 h-4.1Z M74.9,103.4 L84.3,132.5 L65.4,132.5Z M74.9,118.7 L86.5,147.8 L63.2,147.8Z M74.9,134.0 L88.7,163.0 L61.0,163.0Z M74.9,149.3 L90.9,178.3 L58.8,178.3Z M72.6,170.7 h4.6 v9.2 h-4.6Z M122.5,82.3 L134.4,118.8 L110.7,118.8Z M122.5,101.5 L137.2,138.0 L107.9,138.0Z M122.5,120.7 L139.9,157.2 L105.1,157.2Z M122.5,139.9 L142.7,176.4 L102.4,176.4Z M119.7,166.8 h5.8 v11.5 h-5.8Z M169.3,108.9 L177.8,135.0 L160.8,135.0Z M169.3,122.7 L179.8,148.8 L158.8,148.8Z M169.3,136.4 L181.8,162.5 L156.9,162.5Z M169.3,150.2 L183.7,176.3 L154.9,176.3Z M167.2,169.4 h4.1 v8.2 h-4.1Z M200.7,61.0 L214.8,104.5 L186.6,104.5Z M200.7,83.9 L218.1,127.3 L183.3,127.3Z M200.7,106.7 L221.4,150.2 L180.0,150.2Z M200.7,129.6 L224.7,173.1 L176.7,173.1Z M197.3,161.6 h6.9 v13.7 h-6.9Z M252.3,114.6 L260.3,139.1 L244.4,139.1Z M252.3,127.5 L262.1,152.0 L242.5,152.0Z M252.3,140.4 L264.0,164.9 L240.6,164.9Z M252.3,153.3 L265.9,177.8 L238.8,177.8Z M250.4,171.4 h3.9 v7.7 h-3.9Z M289.1,95.8 L299.5,127.8 L278.7,127.8Z M289.1,112.6 L301.9,144.7 L276.3,144.7Z M289.1,129.5 L304.4,161.5 L273.8,161.5Z M289.1,146.3 L306.8,178.4 L271.4,178.4Z M286.6,169.9 h5.1 v10.1 h-5.1Z M316.1,116.8 L323.9,141.0 L308.2,141.0Z M316.1,129.6 L325.8,153.8 L306.4,153.8Z M316.1,142.3 L327.6,166.5 L304.5,166.5Z M316.1,155.0 L329.4,179.2 L302.7,179.2Z M314.2,172.9 h3.8 v7.6 h-3.8Z M358.2,115.5 L366.2,140.3 L350.1,140.3Z M358.2,128.6 L368.1,153.4 L348.2,153.4Z M358.2,141.6 L370.0,166.5 L346.3,166.5Z M358.2,154.7 L371.9,179.6 L344.4,179.6Z M356.2,173.1 h3.9 v7.9 h-3.9Z M413.7,110.8 L421.9,136.2 L405.5,136.2Z M413.7,124.1 L423.9,149.5 L403.5,149.5Z M413.7,137.5 L425.8,162.9 L401.6,162.9Z M413.7,150.8 L427.7,176.2 L399.7,176.2Z M411.7,169.5 h4.0 v8.0 h-4.0Z M444.3,100.0 L454.0,129.9 L434.6,129.9Z M444.3,115.7 L456.3,145.7 L432.3,145.7Z M444.3,131.5 L458.5,161.4 L430.0,161.4Z M444.3,147.2 L460.8,177.2 L427.7,177.2Z M441.9,169.3 h4.7 v9.5 h-4.7Z M475.7,73.5 L488.3,112.2 L463.1,112.2Z M475.7,93.9 L491.2,132.5 L460.2,132.5Z M475.7,114.2 L494.1,152.9 L457.3,152.9Z M475.7,134.6 L497.1,173.3 L454.3,173.3Z M472.7,163.1 h6.1 v12.2 h-6.1Z M507.4,68.5 L520.8,109.9 L493.9,109.9Z M507.4,90.2 L524.0,131.6 L490.8,131.6Z M507.4,112.0 L527.1,153.4 L487.6,153.4Z M507.4,133.8 L530.3,175.2 L484.5,175.2Z M504.1,164.3 h6.5 v13.1 h-6.5Z M546.7,82.1 L558.5,118.5 L534.9,118.5Z M546.7,101.3 L561.3,137.6 L532.1,137.6Z M546.7,120.4 L564.0,156.8 L529.3,156.8Z M546.7,139.6 L566.8,175.9 L526.6,175.9Z M543.8,166.4 h5.7 v11.5 h-5.7Z M584.9,117.5 L592.6,141.0 L577.3,141.0Z M584.9,129.9 L594.3,153.4 L575.5,153.4Z M584.9,142.3 L596.1,165.8 L573.7,165.8Z M584.9,154.6 L597.9,178.1 L571.9,178.1Z M583.1,171.9 h3.7 v7.4 h-3.7Z M641.1,60.4 L655.8,105.5 L626.5,105.5Z M641.1,84.1 L659.2,129.2 L623.1,129.2Z M641.1,107.8 L662.6,152.9 L619.6,152.9Z M641.1,131.6 L666.0,176.6 L616.2,176.6Z M637.6,164.8 h7.1 v14.2 h-7.1Z M678.5,97.4 L688.6,128.4 L668.4,128.4Z M678.5,113.7 L691.0,144.8 L666.0,144.8Z M678.5,130.1 L693.3,161.1 L663.7,161.1Z M678.5,146.4 L695.7,177.5 L661.3,177.5Z M676.0,169.3 h4.9 v9.8 h-4.9Z M725.7,109.6 L733.9,135.0 L717.4,135.0Z M725.7,122.9 L735.8,148.3 L715.5,148.3Z M725.7,136.3 L737.8,161.7 L713.5,161.7Z M725.7,149.7 L739.7,175.1 L711.6,175.1Z M723.6,168.4 h4.0 v8.0 h-4.0Z M763.2,89.2 L774.4,123.6 L752.1,123.6Z M763.2,107.3 L777.0,141.8 L749.4,141.8Z M763.2,125.5 L779.7,159.9 L746.8,159.9Z M763.2,143.6 L782.3,178.0 L744.2,178.0Z M760.5,169.0 h5.4 v10.9 h-5.4Z M805.0,118.2 L812.7,141.7 L797.4,141.7Z M805.0,130.6 L814.4,154.0 L795.7,154.0Z M805.0,142.9 L816.2,166.4 L793.9,166.4Z M805.0,155.3 L818.0,178.7 L792.1,178.7Z M803.2,172.5 h3.7 v7.4 h-3.7Z M844.7,85.2 L855.9,119.8 L833.4,119.8Z M844.7,103.4 L858.6,138.1 L830.8,138.1Z M844.7,121.6 L861.2,156.3 L828.2,156.3Z M844.7,139.9 L863.8,174.5 L825.6,174.5Z M842.0,165.4 h5.5 v10.9 h-5.5Z M884.2,96.3 L894.5,128.0 L874.0,128.0Z M884.2,113.0 L896.9,144.6 L871.6,144.6Z M884.2,129.7 L899.3,161.3 L869.2,161.3Z M884.2,146.3 L901.7,178.0 L866.8,178.0Z M881.8,169.6 h5.0 v10.0 h-5.0Z M913.8,83.1 L925.3,118.4 L902.3,118.4Z M913.8,101.7 L928.0,137.0 L899.7,137.0Z M913.8,120.3 L930.7,155.6 L897.0,155.6Z M913.8,138.9 L933.3,174.2 L894.3,174.2Z M911.0,164.9 h5.6 v11.2 h-5.6Z M961.6,114.4 L969.3,138.1 L954.0,138.1Z M961.6,126.9 L971.1,150.5 L952.2,150.5Z M961.6,139.3 L972.9,163.0 L950.4,163.0Z M961.6,151.8 L974.7,175.4 L948.6,175.4Z M959.8,169.2 h3.7 v7.5 h-3.7Z M998.6,77.1 L1010.8,114.4 L986.5,114.4Z M998.6,96.7 L1013.6,134.1 L983.7,134.1Z M998.6,116.4 L1016.4,153.7 L980.9,153.7Z M998.6,136.0 L1019.3,173.3 L978.0,173.3Z M995.7,163.5 h5.9 v11.8 h-5.9Z M1039.2,104.2 L1048.1,131.7 L1030.2,131.7Z M1039.2,118.7 L1050.2,146.2 L1028.1,146.2Z M1039.2,133.2 L1052.3,160.7 L1026.1,160.7Z M1039.2,147.7 L1054.4,175.2 L1024.0,175.2Z M1037.0,168.0 h4.4 v8.7 h-4.4Z M1080.3,60.4 L1094.8,105.0 L1065.8,105.0Z M1080.3,83.9 L1098.2,128.5 L1062.4,128.5Z M1080.3,107.4 L1101.5,152.0 L1059.0,152.0Z M1080.3,130.9 L1104.9,175.5 L1055.6,175.5Z M1076.7,163.8 h7.1 v14.1 h-7.1Z M1136.1,110.5 L1144.7,137.1 L1127.5,137.1Z M1136.1,124.5 L1146.8,151.1 L1125.4,151.1Z M1136.1,138.5 L1148.8,165.1 L1123.4,165.1Z M1136.1,152.5 L1150.8,179.1 L1121.4,179.1Z M1134.0,172.1 h4.2 v8.4 h-4.2Z M1173.7,108.1 L1182.5,135.3 L1164.9,135.3Z M1173.7,122.4 L1184.6,149.5 L1162.9,149.5Z M1173.7,136.7 L1186.6,163.8 L1160.8,163.8Z M1173.7,150.9 L1188.7,178.1 L1158.7,178.1Z M1171.6,170.9 h4.3 v8.6 h-4.3Z" fill="#0c1511"/>
+    <ellipse class="halo" cx="600" cy="132" rx="120" ry="70" fill="url(#fireglow)"/>
+    <path d="M566,154 L630,140 M570,140 L634,154" stroke="#5b4630" stroke-width="9" stroke-linecap="round"/>
+    <path class="flame" d="M600,88 C622,114 624,136 600,146 C576,136 578,114 600,88Z" fill="#c68f47"/>
+    <path class="flame f2" d="M602,106 C615,122 614,138 601,144 C587,138 588,122 602,106Z" fill="#e2b66d"/>
+    <path class="flame f3" d="M600,124 C607,132 607,140 600,143 C593,140 593,132 600,124Z" fill="#efece3"/>
+    <circle class="spark" cx="596" cy="100" r="1.6" style="animation-delay:-.4s"/>
+    <circle class="spark" cx="606" cy="104" r="1.3" style="animation-delay:-1.6s"/>
+    <circle class="spark" cx="600" cy="96" r="1.1" style="animation-delay:-2.5s"/>
+    <circle class="ff d2" cx="652" cy="91" r="2.4" style="animation-duration:5.4s,12.0s;animation-delay:-3.1s,-3.1s"/>
+    <circle class="ff d2" cx="484" cy="62" r="1.4" style="animation-duration:8.2s,18.1s;animation-delay:-3.9s,-3.9s"/>
+    <circle class="ff d1" cx="152" cy="105" r="2.5" style="animation-duration:6.7s,14.8s;animation-delay:-5.0s,-5.0s"/>
+    <circle class="ff d3" cx="543" cy="75" r="1.9" style="animation-duration:6.0s,13.3s;animation-delay:-4.8s,-4.8s"/>
+    <circle class="ff d2" cx="625" cy="109" r="1.9" style="animation-duration:5.4s,11.9s;animation-delay:-4.5s,-4.5s"/>
+    <circle class="ff d3" cx="1095" cy="103" r="1.6" style="animation-duration:5.5s,12.2s;animation-delay:-1.8s,-1.8s"/>
+    <circle class="ff d2" cx="757" cy="96" r="2.1" style="animation-duration:7.9s,17.3s;animation-delay:-0.6s,-0.6s"/>
+    <circle class="ff d1" cx="986" cy="84" r="2.2" style="animation-duration:8.0s,17.6s;animation-delay:-3.3s,-3.3s"/>
+    <circle class="ff d2" cx="508" cy="119" r="2.0" style="animation-duration:8.7s,19.1s;animation-delay:-4.0s,-4.0s"/>
+    <circle class="ff d3" cx="865" cy="136" r="2.6" style="animation-duration:7.2s,15.8s;animation-delay:-4.4s,-4.4s"/>
+    <circle class="ff d3" cx="282" cy="85" r="2.6" style="animation-duration:4.1s,9.0s;animation-delay:-5.5s,-5.5s"/>
+    <circle class="ff d3" cx="207" cy="74" r="2.5" style="animation-duration:8.8s,19.4s;animation-delay:-5.2s,-5.2s"/>
+    <circle class="ff d1" cx="103" cy="118" r="1.5" style="animation-duration:8.7s,19.2s;animation-delay:-3.1s,-3.1s"/>
+    <circle class="ff d1" cx="1085" cy="106" r="1.4" style="animation-duration:4.9s,10.7s;animation-delay:-2.7s,-2.7s"/>
+    <text class="msg" x="600" y="38" text-anchor="middle">Thanks for stopping by the trailhead.</text>
+  </g>
+</svg>

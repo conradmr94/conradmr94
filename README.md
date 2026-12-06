@@ -1,19 +1,26 @@
-## Matt Conrad
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Matt Conrad — Software Development Engineer II at AWS. Secure cloud infrastructure, developer tooling, and shipped apps.">
+</p>
 
-**Software Development Engineer II at Amazon Web Services.** I design and implement secure,
-low-latency software across cloud infrastructure, developer tooling, and consumer products.
+<p align="center">
+  <a href="https://conradmr94.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-conradmr94.github.io-243530?style=for-the-badge&labelColor=111d18&color=243530"></a>
+  <a href="https://conradmr94.github.io/resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/Résumé-PDF-243530?style=for-the-badge&labelColor=111d18&color=243530"></a>
+  <a href="https://www.linkedin.com/in/matthew-r-conrad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-matthew--r--conrad-243530?style=for-the-badge&labelColor=111d18&color=243530"></a>
+  <a href="mailto:matthew.r.conrad1@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say hello-243530?style=for-the-badge&labelColor=111d18&color=243530"></a>
+</p>
 
-McLean, Virginia · AWS · Northrop Grumman · U.S. Marine Corps · Georgia Tech MSCS ·
+I design and implement secure, low-latency software across cloud infrastructure, developer
+tooling, and consumer products.
+
+**McLean, Virginia** · AWS · Northrop Grumman · U.S. Marine Corps · Georgia Tech MSCS ·
 Michigan BSCS · TS/SCI
 
-[Portfolio](https://conradmr94.github.io) · [Résumé](https://conradmr94.github.io/resume.pdf) ·
-[LinkedIn](https://www.linkedin.com/in/matthew-r-conrad) ·
-[matthew.r.conrad1@gmail.com](mailto:matthew.r.conrad1@gmail.com)
-
-> Most of the code below is private. Links marked 🔒 go to private repositories and will 404
+> 🔒 Most of the code below is private. Links marked 🔒 go to private repositories and will 404
 > unless you have access; ask and I'm happy to walk through any of it.
 
-### Selected work
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
+### 🌲 Selected work
 
 #### [Deva](https://devseccode.com)
 `Python` `FastAPI` `OpenGrep` `TypeScript` `Docker` `GCP`
@@ -56,7 +63,7 @@ application and its supporting cloud services.
 Code: 🔒 [NutriScan](https://github.com/SummerAnn/NutriScan) (iOS app and Cloud Functions) ·
 [YammoingWeb_netlify](https://github.com/conradmr94/YammoingWeb_netlify) (site)
 
-#### More iOS work
+#### 📱 More iOS work
 Three more apps, designed, built, and released end to end.
 
 | App | Stack | | |
@@ -65,7 +72,14 @@ Three more apps, designed, built, and released end to end.
 | **BreatheMindful** — guided breathing, focus sessions, sleep tracking, a spatial ambient-sound mixer | Swift · HealthKit · AVFoundation | [App Store](https://apps.apple.com/eg/app/breathemindful/id6757343368) | [code](https://github.com/conradmr94/BreatheWithMe) |
 | **Lovocado** — a private, offline-first couples app for plans, memories, messaging and wellness data | Swift · Firebase · HealthKit | [App Store](https://apps.apple.com/us/app/lovocado/id6757644902) | 🔒 [code](https://github.com/conradmr94/PartnerApp) |
 
-### Experience
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
+### 🧭 The trail so far
+
+<p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Concord Systems 2025, Amazon Web Services now."></p>
+
+<details>
+<summary><b>Field notes</b> — roles in detail</summary>
 
 - **Software Development Engineer II, Amazon Web Services** · Nov 2025–present · Herndon, VA —
   how a new service reaches developers: the SDKs, the secure path that delivers them, and the
@@ -81,15 +95,22 @@ Three more apps, designed, built, and released end to end.
 - **Counterintelligence Agent · Team Chief · Cyber Network Operator, U.S. Marine Corps** ·
   Aug 2012–Jan 2021
 
-### Research
+</details>
+
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
+### 📜 Research
 
 **Interpretability Gone Bad: The Role of Bounded Rationality in How Practitioners Understand
 Machine Learning.** Harmanpreet Kaur, **Matthew R. Conrad**, et al. *Proc. ACM HCI*, 2024.
 [Paper](https://doi.org/10.1145/3637354) · [PDF](https://conradmr94.github.io/Interpretability_Gone_Bad.pdf)
 
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
 
-### Education & credentials
+### 🎓 Education & credentials
 
 Georgia Institute of Technology, MS Computer Science (machine learning, in progress) ·
 University of Michigan, BS Computer Science, 2024 · CompTIA Security+ and A+, active through
 September 2028 · U.S. Marine Corps: Commendation Medal 2020, Achievement Medal 2016 and 2018
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt="A campfire in the woods. Thanks for stopping by the trailhead."></p>
