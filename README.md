@@ -74,6 +74,12 @@ Three more apps, designed, built, and released end to end.
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
 
+### 🌱 A year in the woods
+
+<p align="center"><img src="https://raw.githubusercontent.com/conradmr94/conradmr94/output/forest.svg" width="100%" alt="The last year of GitHub contributions drawn as a forest, one tree per day: taller trees on busier days. Redrawn daily."></p>
+
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
 ### 🧭 The trail so far
 
 <p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Amazon Web Services now."></p>
