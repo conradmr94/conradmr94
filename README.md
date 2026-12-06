@@ -20,7 +20,35 @@ Michigan BSCS · TS/SCI
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
 
-### 🌲 Selected work
+### A year in the woods
+
+<p align="center"><img src="https://raw.githubusercontent.com/conradmr94/conradmr94/output/forest.svg" width="100%" alt="The last year of GitHub contributions drawn as a forest, one tree per day: taller trees on busier days. Redrawn daily."></p>
+
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
+### The trail so far
+
+<p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Amazon Web Services now."></p>
+
+<details>
+<summary><b>Field notes</b> — roles in detail</summary>
+
+- **Software Development Engineer II, Amazon Web Services** · Nov 2025–present · Herndon, VA —
+  how a new service reaches developers: the SDKs, the secure path that delivers them, and the
+  release infrastructure behind it.
+- **Principal Computer Systems Architect, Northrop Grumman** · May 2023–Oct 2025 ·
+  Los Angeles, CA — architecture and reliability of a large, low-latency datacenter
+  environment supporting real-time work.
+- **Machine Learning Researcher, University of Michigan** · Oct 2021–Oct 2025 · Ann Arbor, MI —
+  how people understand, and misunderstand, machine-learning explanations.
+- **Counterintelligence Agent · Team Chief · Cyber Network Operator, U.S. Marine Corps** ·
+  Aug 2012–Jan 2021
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+
+### Selected work
 
 #### [Deva](https://devseccode.com)
 `Python` `FastAPI` `OpenGrep` `TypeScript` `Docker` `GCP`
@@ -63,7 +91,7 @@ application and its supporting cloud services.
 Code: 🔒 [NutriScan](https://github.com/SummerAnn/NutriScan) (iOS app and Cloud Functions) ·
 [YammoingWeb_netlify](https://github.com/conradmr94/YammoingWeb_netlify) (site)
 
-#### 📱 More iOS work
+#### More iOS work
 Three more apps, designed, built, and released end to end.
 
 | App | Stack | | |
@@ -74,35 +102,7 @@ Three more apps, designed, built, and released end to end.
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
 
-### 🌱 A year in the woods
-
-<p align="center"><img src="https://raw.githubusercontent.com/conradmr94/conradmr94/output/forest.svg" width="100%" alt="The last year of GitHub contributions drawn as a forest, one tree per day: taller trees on busier days. Redrawn daily."></p>
-
-<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
-
-### 🧭 The trail so far
-
-<p align="center"><img src="assets/trail.svg" width="100%" alt="Career trail: U.S. Marine Corps 2012, University of Michigan 2021, Northrop Grumman 2023, Amazon Web Services now."></p>
-
-<details>
-<summary><b>Field notes</b> — roles in detail</summary>
-
-- **Software Development Engineer II, Amazon Web Services** · Nov 2025–present · Herndon, VA —
-  how a new service reaches developers: the SDKs, the secure path that delivers them, and the
-  release infrastructure behind it.
-- **Principal Computer Systems Architect, Northrop Grumman** · May 2023–Oct 2025 ·
-  Los Angeles, CA — architecture and reliability of a large, low-latency datacenter
-  environment supporting real-time work.
-- **Machine Learning Researcher, University of Michigan** · Oct 2021–Oct 2025 · Ann Arbor, MI —
-  how people understand, and misunderstand, machine-learning explanations.
-- **Counterintelligence Agent · Team Chief · Cyber Network Operator, U.S. Marine Corps** ·
-  Aug 2012–Jan 2021
-
-</details>
-
-<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
-
-### 📜 Research
+### Research
 
 **Interpretability Gone Bad: The Role of Bounded Rationality in How Practitioners Understand
 Machine Learning.** Harmanpreet Kaur, **Matthew R. Conrad**, et al. *Proc. ACM HCI*, 2024.
@@ -110,7 +110,7 @@ Machine Learning.** Harmanpreet Kaur, **Matthew R. Conrad**, et al. *Proc. ACM H
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
 
-### 🎓 Education & credentials
+### Education & credentials
 
 Georgia Institute of Technology, MS Computer Science (machine learning, in progress) ·
 University of Michigan, BS Computer Science, 2024 · CompTIA Security+ and A+, active through
